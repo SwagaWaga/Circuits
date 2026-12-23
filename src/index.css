@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="petzold"] {
+  --bg-canvas: #f7f3e9;
+  --bg-panel: #efe9da;
+  --bg-elevated: #faf7ef;
+  --bg-hover: #e5decb;
+  --border-ink: #2b2623;
+  --border-subtle: #cfc5ae;
+  --text-primary: #1e1b18;
+  --text-secondary: #5c5346;
+  --text-muted: #847968;
+  --accent-crimson: #d92b2b;
+  --accent-crimson-soft: rgba(217, 43, 43, 0.14);
+  --accent-amber: #b45309;
+  --accent-emerald: #15803d;
+  --accent-cobalt: #1d4ed8;
+  --grid-minor: #eae2cf;
+  --grid-major: #d8ceb7;
+  --wire-low: #2b2623;
+  --wire-high: #d92b2b;
+  --wire-glow: rgba(217, 43, 43, 0.28);
+  --gnd-rail: #1d4ed8;
+  --vcc-rail: #d92b2b;
+  --font-display: 'Newsreader', Georgia, serif;
+  --font-ui: 'Space Grotesk', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+}
+
+[data-theme="pcb"] {
+  --bg-canvas: #0b1318;
+  --bg-panel: #101b22;
+  --bg-elevated: #16242d;
+  --bg-hover: #1d2f3b;
+  --border-ink: #4f6b7a;
+  --border-subtle: #213542;
+  --text-primary: #e6f0f5;
+  --text-secondary: #9bb3c2;
+  --text-muted: #658091;
+  --accent-crimson: #ff4757;
+  --accent-crimson-soft: rgba(255, 71, 87, 0.18);
+  --accent-amber: #f59e0b;
+  --accent-emerald: #10b981;
+  --accent-cobalt: #38bdf8;
+  --grid-minor: #13212a;
+  --grid-major: #1b2f3c;
+  --wire-low: #4b6777;
+  --wire-high: #ff4757;
+  --wire-glow: rgba(255, 71, 87, 0.42);
+  --gnd-rail: #38bdf8;
+  --vcc-rail: #ff4757;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-ui);
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-serif-editorial {
+  font-family: var(--font-display);
+}
+
+.font-mono-label {
+  font-family: var(--font-mono);
+}
+
+/* Custom thin scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-subtle);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
